@@ -1,0 +1,14 @@
+E:\vs_project\DzNumber13(transport_system)\DzNumber13(transport_system)\bin\Debug\net8.0\DzNumber13(transport_system).exe
+E:\vs_project\DzNumber13(transport_system)\DzNumber13(transport_system)\bin\Debug\net8.0\DzNumber13(transport_system).deps.json
+E:\vs_project\DzNumber13(transport_system)\DzNumber13(transport_system)\bin\Debug\net8.0\DzNumber13(transport_system).runtimeconfig.json
+E:\vs_project\DzNumber13(transport_system)\DzNumber13(transport_system)\bin\Debug\net8.0\DzNumber13(transport_system).dll
+E:\vs_project\DzNumber13(transport_system)\DzNumber13(transport_system)\bin\Debug\net8.0\DzNumber13(transport_system).pdb
+E:\vs_project\DzNumber13(transport_system)\DzNumber13(transport_system)\obj\Debug\net8.0\DzNumber13(transport_system).GeneratedMSBuildEditorConfig.editorconfig
+E:\vs_project\DzNumber13(transport_system)\DzNumber13(transport_system)\obj\Debug\net8.0\DzNumber13(transport_system).AssemblyInfoInputs.cache
+E:\vs_project\DzNumber13(transport_system)\DzNumber13(transport_system)\obj\Debug\net8.0\DzNumber13(transport_system).AssemblyInfo.cs
+E:\vs_project\DzNumber13(transport_system)\DzNumber13(transport_system)\obj\Debug\net8.0\DzNumber13(transport_system).csproj.CoreCompileInputs.cache
+E:\vs_project\DzNumber13(transport_system)\DzNumber13(transport_system)\obj\Debug\net8.0\DzNumber13(transport_system).dll
+E:\vs_project\DzNumber13(transport_system)\DzNumber13(transport_system)\obj\Debug\net8.0\refint\DzNumber13(transport_system).dll
+E:\vs_project\DzNumber13(transport_system)\DzNumber13(transport_system)\obj\Debug\net8.0\DzNumber13(transport_system).pdb
+E:\vs_project\DzNumber13(transport_system)\DzNumber13(transport_system)\obj\Debug\net8.0\DzNumber13(transport_system).genruntimeconfig.cache
+E:\vs_project\DzNumber13(transport_system)\DzNumber13(transport_system)\obj\Debug\net8.0\ref\DzNumber13(transport_system).dll
